@@ -1,6 +1,8 @@
 # Secure Aggregation with Ring LWE
 
 ## Description
+Used in **[Buffalo: A Practical Secure Aggregation Protocol for Buffered Asynchronous Federated Learning](https://doi.org/10.1145/3714393.3726498)** (ACM CODASPY 2025), code: [rtaiello/buffalo](https://github.com/rtaiello/buffalo).
+
 
 This repository contains a Python implementation of the RLWE-SA protocol, as proposed in [ACORN: Input Validation for Secure Aggregation](https://eprint.iacr.org/2022/1461.pdf) (Section 3.2). The implementation is built upon the [Google Shell Encryption library](https://github.com/google/shell-encryption).
 
@@ -63,3 +65,5 @@ To run the code, refer to the [Jupyter Notebook example](https://github.com/rtai
 - **FTSA Repository**: [Fault-Tolerant Secure Aggregation](https://github.com/MohamadMansouri/fault-tolerant-secure-agg)  
 - **Google Shell Repository**: [Google Shell Encryption](https://github.com/google/shell-encryption)
 
+## License
+Original code in this repository is released under the [MIT License](LICENSE). The bundled `rlwe_sa/cc/shell_encryption` library is © Google LLC and distributed under the Apache License 2.0 (see the headers in those files).
